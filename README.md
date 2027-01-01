@@ -44,3 +44,11 @@ Corregge le rotelle del mouse consumate che scorrono nella direzione sbagliata. 
 **Framework:** .NET, React, Laravel, Three.js, Jetpack Compose
 
 **Piattaforme:** Windows, Linux, Android
+
+## Attività su GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leozz18/Leozz18/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leozz18/Leozz18/output/github-snake.svg">
+  <img alt="Un serpente che mangia i miei commit" src="https://raw.githubusercontent.com/Leozz18/Leozz18/output/github-snake.svg" width="100%">
+</picture>
