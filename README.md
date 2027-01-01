@@ -1,57 +1,46 @@
-# Leonardo Oian
+<img src="assets/nome.svg" width="100%" alt="Leonardo Oian">
 
-**Studente di Informatica all'Università di Padova**
+Studio **Informatica all'Università di Padova** e sviluppo applicazioni per Windows, web e Android. Mi interessano soprattutto la programmazione di sistema e la sicurezza applicativa.
 
-Sviluppo applicazioni desktop, web e mobile, con un interesse particolare per la programmazione di sistema e la sicurezza applicativa.
+Quasi tutti i miei progetti partono da un problema che ho avuto davvero: una rotella del mouse consumata, un binario che cambia all'ultimo minuto.
 
-## Progetti selezionati
+## Progetti
 
 ### [Notch](https://github.com/Leozz18/notch)
 
-Barra flottante per Windows 11 con musica, file, appunti, timer e video YouTube. Scambia file con Android tramite Quick Share, senza installare nulla sul telefono. Un solo eseguibile, disegnato direttamente dalla scheda grafica.
+<a href="https://github.com/Leozz18/notch"><img src="https://raw.githubusercontent.com/Leozz18/notch/main/assets/banner.png" width="100%" alt="Notch aperto sulla scheda Musica, con una richiesta di trasferimento da un telefono Android"></a>
 
-`Rust` `Win32` `Direct2D` &nbsp;·&nbsp; [Download](https://github.com/Leozz18/notch/releases/latest)
+Una barra in cima allo schermo di Windows 11 per musica, file, appunti e timer. Scambia file con Android tramite Quick Share, senza installare nulla sul telefono. È un solo eseguibile, disegnato direttamente dalla scheda grafica.
 
-### [Scroll Fix](https://github.com/Leozz18/scroll-fix)
-
-Utility per Windows che corregge lo scorrimento involontario causato dalle rotelle del mouse usurate. Filtra gli impulsi errati a livello di input, prima che raggiungano le applicazioni.
-
-`C#` `.NET 8` `Win32` &nbsp;·&nbsp; [Download](https://github.com/Leozz18/scroll-fix/releases/latest)
+**Rust, Win32, Direct2D.** [Scarica l'ultima versione](https://github.com/Leozz18/notch/releases/latest)
 
 ### [Il mio treno](https://github.com/Leozz18/il-mio-treno)
 
-Monitoraggio in tempo reale dei treni italiani: binario, ritardo, fermate e avviso di discesa. Disponibile come web app e come applicazione Android nativa.
+<a href="https://il-mio-treno.vercel.app"><img src="assets/il-mio-treno.png" width="100%" alt="Il mio treno: a sinistra binario e ritardo di un regionale per Venezia, a destra le partenze da Padova"></a>
 
-`JavaScript` `Kotlin` `Jetpack Compose` &nbsp;·&nbsp; [Web app](https://il-mio-treno.vercel.app) &nbsp;·&nbsp; [Codice Android](https://github.com/Leozz18/il-mio-treno-android)
+Segue i treni italiani in tempo reale: binario, ritardo, fermate e un avviso quando è ora di scendere. È nato per la mia tratta da pendolare verso l'università, ed esiste come web app e come app Android nativa.
 
-### [Aura](https://github.com/Leozz18/aura-remove-bg)
+**JavaScript, Kotlin, Jetpack Compose.** [Apri la web app](https://il-mio-treno.vercel.app) oppure [guarda il codice Android](https://github.com/Leozz18/il-mio-treno-android)
 
-Applicazione Windows per rimuovere lo sfondo dalle immagini. Il modello AI viene eseguito in locale: le foto non lasciano mai il computer.
+### [Scroll Fix](https://github.com/Leozz18/scroll-fix)
 
-`TypeScript` `Python` `ONNX Runtime` &nbsp;·&nbsp; [Download](https://github.com/Leozz18/aura-remove-bg/releases)
+Corregge le rotelle del mouse consumate che scorrono nella direzione sbagliata. Riconosce gli impulsi errati e li blocca prima che arrivino alle applicazioni, senza rallentare i cambi di direzione voluti. È stato scaricato più di 900 volte.
 
-### [TrueAudioRand](https://github.com/Leozz18/TrueAudioRand)
+**C#, .NET 8, Win32.** [Scarica l'ultima versione](https://github.com/Leozz18/scroll-fix/releases/latest)
 
-Libreria C che genera numeri casuali dal rumore di fondo del microfono, con debiasing di Von Neumann e sbiancamento SHA-256.
+### Altri progetti
 
-`C` `PortAudio` `Win32`
+| Progetto | Cosa fa | Tecnologie |
+|:--|:--|:--|
+| [Aura](https://github.com/Leozz18/aura-remove-bg) | Rimuove lo sfondo dalle foto con un modello AI che gira sul computer | TypeScript, Python, ONNX |
+| [TrueAudioRand](https://github.com/Leozz18/TrueAudioRand) | Genera numeri casuali dal rumore di fondo del microfono | C, PortAudio |
+| [Laptop diagnostics kit](https://github.com/Leozz18/laptop-diagnostics-kit) | Controlla disco, batteria, temperature e driver di un portatile | PowerShell, C# |
+| [InstantKey](https://github.com/Leozz18/InstantKey) | Negozio di chiavi per videogiochi, progetto scolastico in coppia | Laravel, React |
 
 ## Competenze
 
-| | |
-|:--|:--|
-| **Linguaggi** | C, C++, C#, Rust, Java, Kotlin, Python, JavaScript, TypeScript, PowerShell |
-| **Framework** | .NET, React, Laravel, Three.js, Jetpack Compose |
-| **Piattaforme** | Windows, Linux, Android |
+**Linguaggi:** C, C++, C#, Rust, Java, Kotlin, Python, JavaScript, TypeScript, PowerShell
 
-## Attività su GitHub
+**Framework:** .NET, React, Laravel, Three.js, Jetpack Compose
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leozz18/Leozz18/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leozz18/Leozz18/output/github-snake.svg" />
-  <img alt="Un serpente che mangia i miei commit" src="https://raw.githubusercontent.com/Leozz18/Leozz18/output/github-snake.svg" width="100%" />
-</picture>
-
-## Contatti
-
-[Instagram](https://instagram.com/___leo_18___) &nbsp;·&nbsp; [Reddit](https://reddit.com/user/leoninja18)
+**Piattaforme:** Windows, Linux, Android
