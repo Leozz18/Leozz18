@@ -6,6 +6,12 @@ Sviluppo applicazioni desktop, web e mobile, con un interesse particolare per la
 
 ## Progetti selezionati
 
+### [Notch](https://github.com/Leozz18/notch)
+
+Barra flottante per Windows 11 con musica, file, appunti, timer e video YouTube. Scambia file con Android tramite Quick Share, senza installare nulla sul telefono. Un solo eseguibile, disegnato direttamente dalla scheda grafica.
+
+`Rust` `Win32` `Direct2D` &nbsp;·&nbsp; [Download](https://github.com/Leozz18/notch/releases/latest)
+
 ### [Scroll Fix](https://github.com/Leozz18/scroll-fix)
 
 Utility per Windows che corregge lo scorrimento involontario causato dalle rotelle del mouse usurate. Filtra gli impulsi errati a livello di input, prima che raggiungano le applicazioni.
@@ -34,7 +40,7 @@ Libreria C che genera numeri casuali dal rumore di fondo del microfono, con debi
 
 | | |
 |:--|:--|
-| **Linguaggi** | C, C++, C#, Java, Kotlin, Python, JavaScript, TypeScript, PowerShell |
+| **Linguaggi** | C, C++, C#, Rust, Java, Kotlin, Python, JavaScript, TypeScript, PowerShell |
 | **Framework** | .NET, React, Laravel, Three.js, Jetpack Compose |
 | **Piattaforme** | Windows, Linux, Android |
 
